@@ -2,11 +2,64 @@
 <html>
 <head>
   <meta charset="UTF-8">
+  <title>Mini App</title>
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: #0f0f0f;
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      text-align: center;
+      background: #1a1a1a;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.6);
+      width: 90%;
+      max-width: 400px;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    button {
+      background: linear-gradient(135deg, #3a3a3a, #1f1f1f);
+      border: none;
+      padding: 15px 25px;
+      border-radius: 12px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.2s;
+      width: 100%;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      background: linear-gradient(135deg, #4a4a4a, #2a2a2a);
+    }
+
+    button:active {
+      transform: scale(0.98);
+    }
+  </style>
 </head>
+
 <body>
-  <h2>Привет 👋</h2>
-  <button onclick="sendData()">Отправить данные</button>
+  <div class="container">
+    <h2>Привет 👋</h2>
+    <button onclick="sendData()">Отправить данные 🚀</button>
+  </div>
 
   <script>
     const tg = window.Telegram.WebApp;
