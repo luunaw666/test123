@@ -58,15 +58,15 @@
 <body>
   <div class="container">
     <h2>Привет 👋</h2>
-    <button onclick="sendData()">Отправить данные 🚀</button>
+    <button onclick="getAccount()">Мой аккаунт 👤</button>
   </div>
 
   <script>
     const tg = window.Telegram.WebApp;
     tg.expand();
 
-    function sendData() {
-      tg.sendData("hello from app");
+    function getAccount() {
+      tg.sendData("get_account");
     }
   </script>
 </body>
